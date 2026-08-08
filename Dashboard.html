@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Dashboard — Waypoint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 30 30" fill="none"><path d="M4 24L12 8L16 15L20 6L26 24H4Z" fill="#d9a441" stroke="#d9a441" stroke-linejoin="round"/></svg>
+      Waypoint
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Courses</a>
+      <a href="dashboard.html" class="active">My Dashboard</a>
+      <a href="index.html#about">About</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-student" href="dashboard.html">
+        <span class="avatar" id="student-initials">AR</span>
+        <span class="nav-student-name" id="student-name">Alex Rivera</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Courses</a>
+    <a href="dashboard.html">My Dashboard</a>
+  </div>
+</nav>
+
+<header class="dash-header">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow on-ink">Welcome back</div>
+      <h1 id="dash-greeting">Your trails</h1>
+      <p>Every course you've started, with progress tracked waypoint by waypoint.</p>
+    </div>
+    <a href="index.html" class="btn-ochre">+ Start a new trail</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="stat-strip">
+      <div class="stat-box"><b id="stat-enrolled">0</b><span>Trails enrolled</span></div>
+      <div class="stat-box"><b id="stat-progress">0</b><span>In progress</span></div>
+      <div class="stat-box"><b id="stat-completed">0</b><span>Completed</span></div>
+      <div class="stat-box"><b id="stat-hours">0h</b><span>Hours walked</span></div>
+    </div>
+
+    <section class="section pt-0">
+      <div class="section-head">
+        <div><h2>In your pack</h2></div>
+      </div>
+      <div id="dash-course-list"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <svg width="22" height="22" viewBox="0 0 30 30" fill="none"><path d="M4 24L12 8L16 15L20 6L26 24H4Z" fill="#d9a441" stroke="#d9a441" stroke-linejoin="round"/></svg>
+      Waypoint
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Courses</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+  </div>
+  <div class="footer-bottom">Waypoint — a demo learning platform built for practice, not a real product.</div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Course — Waypoint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 30 30" fill="none"><path d="M4 24L12 8L16 15L20 6L26 24H4Z" fill="#d9a441" stroke="#d9a441" stroke-linejoin="round"/></svg>
+      Waypoint
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Courses</a>
+      <a href="dashboard.html">My Dashboard</a>
+      <a href="index.html#about">About</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-student" href="dashboard.html">
+        <span class="avatar">AR</span>
+        <span class="nav-student-name">Alex Rivera</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Courses</a>
+    <a href="dashboard.html">My Dashboard</a>
+  </div>
+</nav>
+
+<div id="course-detail-root">
+  <header class="detail-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Courses</a> / <span id="detail-eyebrow">Category</span></div>
+      <h1 id="detail-title">Course title</h1>
+      <p class="detail-tagline" id="detail-tagline">Tagline</p>
+      <div class="detail-meta-row">
+        <span class="item" id="detail-rating"></span>
+        <span class="item" id="detail-students"></span>
+        <span class="item" id="detail-duration"></span>
+        <span class="item" id="detail-level"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap detail-layout">
+    <div>
+      <div class="detail-block">
+        <h2>About this trail</h2>
+        <p class="lead" id="detail-description"></p>
+      </div>
+
+      <div class="detail-block">
+        <h2>What you'll be able to do</h2>
+        <ul class="outcomes-list" id="outcomes-list"></ul>
+      </div>
+
+      <div class="detail-block">
+        <h2>The route, waypoint by waypoint</h2>
+        <ul class="syllabus-trail" id="syllabus-trail"></ul>
+      </div>
+
+      <div class="detail-block">
+        <h2>Your guide</h2>
+        <div class="instructor-card">
+          <div class="instructor-avatar" id="instructor-initials"></div>
+          <div>
+            <h4 id="instructor-name"></h4>
+            <span id="instructor-role"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside>
+      <div class="enroll-card">
+        <div class="enroll-price" id="enroll-price"></div>
+        <button class="btn-primary btn-block" id="enroll-btn">Enroll now</button>
+        <ul class="enroll-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Lifetime access to all waypoints</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Progress tracked on your dashboard</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Certificate at the summit</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Learn on any device</li>
+        </ul>
+        <div class="enroll-note">30-day refund if the trail isn't for you</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <svg width="22" height="22" viewBox="0 0 30 30" fill="none"><path d="M4 24L12 8L16 15L20 6L26 24H4Z" fill="#d9a441" stroke="#d9a441" stroke-linejoin="round"/></svg>
+      Waypoint
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Courses</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+  </div>
+  <div class="footer-bottom">Waypoint — a demo learning platform built for practice, not a real product.</div>
+</footer>
+
+<div class="modal-overlay" id="enroll-modal">
+  <div class="modal-card"><div class="modal-body"></div></div>
+</div>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

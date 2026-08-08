@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Waypoint — Learn Skills That Go Somewhere</title>
+<meta name="description" content="Waypoint is a learning platform where every course is a marked trail — clear waypoints, real projects, and a summit worth reaching." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 30 30" fill="none"><path d="M4 24L12 8L16 15L20 6L26 24H4Z" fill="#d9a441" stroke="#d9a441" stroke-linejoin="round"/></svg>
+      Waypoint
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Courses</a>
+      <a href="dashboard.html">My Dashboard</a>
+      <a href="index.html#about">About</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-student" href="dashboard.html">
+        <span class="avatar">AR</span>
+        <span class="nav-student-name">Alex Rivera</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Courses</a>
+    <a href="dashboard.html">My Dashboard</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow on-ink hero-eyebrow">Online learning, mapped like a trail</div>
+      <h1>Learn skills that go <em>somewhere.</em></h1>
+      <p class="hero-sub">Every Waypoint course is broken into marked waypoints — real lessons, real checkpoints, one summit project. No endless scroll of videos you'll never finish.</p>
+      <div class="hero-actions">
+        <a href="#catalogue" class="btn-primary">Browse courses</a>
+        <a href="dashboard.html" class="btn-outline on-ink">Go to my dashboard</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>6</b><span>Active trails</span></div>
+        <div class="hero-stat"><b>98k+</b><span>Learners walking them</span></div>
+        <div class="hero-stat"><b>4.7</b><span>Avg. trail rating</span></div>
+      </div>
+    </div>
+    <div class="hero-trail">
+      <div class="trail-card">
+        <div class="eyebrow on-ink">Python for Data Analysis</div>
+        <ul class="route-list">
+          <li class="done"><b>Basecamp</b> — setup & first dataset</li>
+          <li class="done"><b>Cleaning the trail</b> — messy data</li>
+          <li class="current"><b>Charting the route</b> — visualization</li>
+          <li><b>Summit project</b> — full analysis</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="catalogue">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Choose your trail</h2>
+          <p>Six routes, six terrains. Filter by subject and find the one that matches where you're trying to go.</p>
+        </div>
+      </div>
+
+      <div class="filter-row" id="filter-row">
+        <button class="filter-chip active" data-category="All">All trails</button>
+        <button class="filter-chip" data-category="Data & Analytics">Data & Analytics</button>
+        <button class="filter-chip" data-category="Design">Design</button>
+        <button class="filter-chip" data-category="Art & Craft">Art & Craft</button>
+        <button class="filter-chip" data-category="Personal Development">Personal Development</button>
+        <button class="filter-chip" data-category="Business & Writing">Business & Writing</button>
+      </div>
+
+      <div class="course-grid" id="course-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="about">
+  <div class="wrap">
+    <div class="footer-brand">
+      <svg width="22" height="22" viewBox="0 0 30 30" fill="none"><path d="M4 24L12 8L16 15L20 6L26 24H4Z" fill="#d9a441" stroke="#d9a441" stroke-linejoin="round"/></svg>
+      Waypoint
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Courses</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="#catalogue">Catalogue</a>
+    </div>
+  </div>
+  <div class="footer-bottom">Waypoint — a demo learning platform built for practice, not a real product.</div>
+</footer>
+
+<div class="modal-overlay" id="enroll-modal">
+  <div class="modal-card"><div class="modal-body"></div></div>
+</div>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
